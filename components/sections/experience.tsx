@@ -52,7 +52,7 @@ function ExperienceCard({
             </p>
           ) : null}
 
-          <p className="mt-4 text-sm leading-relaxed text-muted">{item.summary}</p>
+          {item.summary && <p className="mt-4 text-sm leading-relaxed text-muted">{item.summary}</p>}
 
           <ul className="mt-4 space-y-2.5">
             {item.bullets.map((b) => (
