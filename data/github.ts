@@ -61,3 +61,14 @@ export const fallbackRepos: Repo[] = [
     stars: 0,
   },
 ];
+
+// Keep projects removed from the portfolio out of the live activity cards too.
+export const excludedGithubRepos = new Set([
+  "jobscout",
+  "pagelens",
+  "sticky-notepad",
+  "opspulse-monitoring-dashboard-with-discord-gmail-alerts",
+  "pokemon-tcg-ai-agent",
+  "ai-agent-security-multistep-attacks",
+  "kaggle-playground-s6e7",
+]);

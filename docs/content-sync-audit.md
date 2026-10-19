@@ -30,3 +30,7 @@ Older original work still absent includes OpportunityMailer, Gen-quiz, BroncoNew
 The GitHub activity section fetches six recent, non-fork repositories with descriptions from the API and revalidates hourly. The curated project catalog, experience, and PDF are maintained manually. A new repository will not automatically create a project entry.
 
 Changes are local until committed and published through the site's deployment process.
+
+## Subsequent portfolio selection
+
+At the user’s request, removed jobscout, PageLens (referred to as “openlens”), Sticky Notepad, OpsPulse, and the Kaggle project entries. Their overview assets were removed and these repositories are excluded from live GitHub activity cards. EvalForge remains listed. Removed the experience section subtitle.
