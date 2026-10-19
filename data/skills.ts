@@ -38,7 +38,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Backend",
     description: "APIs and services designed for correctness and scale.",
     icon: Server,
-    skills: ["Microservices", "REST APIs", "gRPC", "Spring Boot", "Node.js / Express", "Flask", "Swagger/OpenAPI", "GraphQL"],
+    skills: ["Microservices", "REST APIs", "gRPC", "Spring Boot", "Node.js / Express", "Flask", "FastAPI", "Swagger/OpenAPI", "GraphQL"],
   },
   {
     id: "ai-ml",
@@ -52,7 +52,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Testing & Automation",
     description: "Automated regression, API, and data validation for enterprise release pipelines.",
     icon: ShieldCheck,
-    skills: ["Rest Assured", "JUnit", "Selenium", "Cucumber", "JMeter", "Postman", "Regression & Smoke Suites", "Page Object Model", "Vitest", "Playwright"],
+    skills: ["Rest Assured", "JUnit", "Selenium", "Cucumber", "JMeter", "Postman", "Regression & Smoke Suites", "Page Object Model", "Vitest", "Playwright", "pytest", "TestNG", "Appium"],
   },
   {
     id: "cloud",
@@ -66,7 +66,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Data, Messaging & Observability",
     description: "Data stores, event streams, and the metrics that keep them honest.",
     icon: Database,
-    skills: ["PostgreSQL", "Cosmos DB", "Firestore", "MongoDB", "Redis", "Kafka", "Databricks", "Azure Storage", "Prometheus", "Grafana"],
+    skills: ["PostgreSQL", "Cosmos DB", "Firestore", "MongoDB", "Redis", "Kafka", "Databricks", "Azure Storage", "Azure Service Bus", "SQLite", "Prometheus", "Grafana"],
   },
   {
     id: "tools",
