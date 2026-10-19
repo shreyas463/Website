@@ -23,6 +23,168 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+{
+  "id": "evalforge",
+  "title": "EvalForge",
+  "problem": "AI changes can pass average scores while breaking critical cases.",
+  "solution": "A local evaluation engine comparing baseline and candidate AI applications on versioned datasets, with category and critical-case gates, immutable evidence, a dashboard, and recorded-result replay. Core engine and local workflows are implemented; hosted workers remain planned.",
+  "categories": [
+    "AI",
+    "Automation",
+    "Backend"
+  ],
+  "stack": [
+    "Python",
+    "pytest",
+    "PostgreSQL",
+    "GitHub Actions"
+  ],
+  "features": [
+    "Paired evaluations with deterministic checks, schema validation, and category and critical-case quality gates",
+    "Public SQuAD subset benchmark detects annotated-source retrieval recall dropping from 98% to 88.5% across 200 questions",
+    "Python 3.11–3.14 CI with PostgreSQL integration, a 90% coverage threshold, diagnostic artifacts, and deliberately failing regression fixtures",
+    "Local dashboard, approved baselines, deterministic tool-trajectory checks, and human-review exports"
+  ],
+  "image": "/projects/evalforge/overview.svg",
+  "github": "https://github.com/shreyas463/EvalForge",
+  "featured": true
+},
+{
+  "id": "jobscout",
+  "title": "jobscout",
+  "problem": "Job listings rarely make sponsorship eligibility easy to assess.",
+  "solution": "A resume-aware job finder matching public Greenhouse and Lever listings against skills, salary preferences, and sponsorship signals, with support for importing DOL employer history.",
+  "categories": [
+    "Full Stack",
+    "Automation"
+  ],
+  "stack": [
+    "Node.js",
+    "SQLite",
+    "Claude API"
+  ],
+  "features": [
+    "PDF, DOCX, and text resume extraction with optional Claude profiling and a keyword fallback",
+    "Weighted matching with explicit sponsorship-language classification",
+    "Tests for salary parsing, deduplication, sponsorship rules, and scoring"
+  ],
+  "image": "/projects/jobscout/overview.svg",
+  "github": "https://github.com/shreyas463/jobscout"
+},
+{
+  "id": "opspulse",
+  "title": "OpsPulse",
+  "problem": "Service failures need metrics and actionable alerts to investigate.",
+  "solution": "A containerized monitoring demo combining an instrumented Express application, Prometheus metrics, Grafana dashboards, and Alertmanager notifications.",
+  "categories": [
+    "Cloud",
+    "Automation"
+  ],
+  "stack": [
+    "Node.js",
+    "Prometheus",
+    "Grafana",
+    "Docker",
+    "k6"
+  ],
+  "features": [
+    "Latency, request, error-rate, and system-metric dashboards",
+    "Configurable Discord and Gmail alerts through Alertmanager",
+    "Chaos endpoints and k6 scenarios exercise high latency, errors, and downtime"
+  ],
+  "image": "/projects/opspulse/overview.svg",
+  "github": "https://github.com/shreyas463/OpsPulse-Monitoring-Dashboard-with-Discord-Gmail-Alerts"
+},
+{
+  "id": "pagelens",
+  "title": "PageLens",
+  "problem": "SEO metadata is difficult to inspect across search and social previews.",
+  "solution": "A web tool that fetches page HTML, inspects SEO and social metadata, and presents structured-data analysis and recommendations.",
+  "categories": [
+    "Full Stack"
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Recharts",
+    "Cheerio"
+  ],
+  "features": [
+    "Title, description, canonical, robots, and social metadata analysis",
+    "Google and social sharing previews",
+    "JSON-LD inspection with recommendations"
+  ],
+  "image": "/projects/pagelens/overview.svg",
+  "github": "https://github.com/shreyas463/PageLens",
+  "demo": "https://page-lens.vercel.app"
+},
+{
+  "id": "sticky-notepad",
+  "title": "Sticky Notepad",
+  "problem": "Browser notes should stay within reach while navigating.",
+  "solution": "A Chrome and Brave extension with persistent draggable notes, resize controls, themes, autosave, and local or synced storage. Available for manual installation.",
+  "categories": [
+    "Full Stack"
+  ],
+  "stack": [
+    "JavaScript",
+    "Chrome Extensions API",
+    "HTML/CSS"
+  ],
+  "features": [
+    "Multiple draggable, resizable notes with minimize controls",
+    "Adjustable themes, opacity, and font size",
+    "Autosave with local and cross-device storage options"
+  ],
+  "image": "/projects/sticky-notepad/overview.svg",
+  "github": "https://github.com/shreyas463/sticky-notepad"
+},
+{
+  "id": "pokemon-agent",
+  "title": "Pokémon TCG Battle Agent",
+  "problem": "A card-game agent must make decisions under uncertainty while respecting legal actions.",
+  "solution": "A public engineering showcase of a legal-action decision policy and self-play evaluation harness. Running it requires proprietary competition materials that are excluded from the repository.",
+  "categories": [
+    "AI",
+    "Research"
+  ],
+  "stack": [
+    "Python",
+    "Self-play",
+    "Simulation"
+  ],
+  "features": [
+    "Scores engine-provided legal actions with defensive fallback behavior",
+    "Seat-swapped self-play against random and greedy baselines",
+    "Reports win rates, failures, and game length; competitive deck details are withheld"
+  ],
+  "image": "/projects/pokemon-agent/overview.svg",
+  "github": "https://github.com/shreyas463/pokemon-tcg-ai-agent"
+},
+{
+  "id": "student-health",
+  "title": "Student Health Risk",
+  "problem": "Imbalanced synthetic classes make ordinary accuracy a misleading objective.",
+  "solution": "A Kaggle classification experiment using class-balanced training, stratified validation, and out-of-fold decision-rule tuning on 690k synthetic training rows.",
+  "categories": [
+    "AI",
+    "Research"
+  ],
+  "stack": [
+    "Python",
+    "LightGBM",
+    "XGBoost",
+    "scikit-learn"
+  ],
+  "features": [
+    "Compares seven model families with balanced accuracy",
+    "Tunes class probability multipliers using out-of-fold predictions",
+    "Investigates source-data rules, feature engineering, and model blending"
+  ],
+  "image": "/projects/student-health/overview.svg",
+  "github": "https://github.com/shreyas463/kaggle-playground-s6e7"
+},
   {
     id: "racklab",
     title: "RackLAB",
@@ -38,6 +200,7 @@ export const projects: Project[] = [
       "First-person exploration of 6 openable racks and 36 live-simulated servers with a thermal view",
       "Real-time power chain — utility grid, UPS batteries and diesel generator with realistic timing",
       "Pure, unit-tested simulation core (38 Vitest tests), with code-splitting that cut the initial payload 78% to a 64 kB gzip entry chunk",
+      "CI gates deployment on lint, simulation and state-orchestration tests, and production builds",
     ],
     image: "/projects/racklab/poster.jpg",
     video: "/projects/racklab/demo.mp4",
@@ -169,13 +332,15 @@ export const projects: Project[] = [
     problem:
       "Job seekers rarely get objective feedback on how a resume reads to screeners and ATS systems.",
     solution:
-      "A resume analyzer and builder that scores across impact, skills, structure, ATS readiness, and writing — every check visible, matched against any job description, with a step-by-step builder and live PDF export. Runs entirely client-side, no sign-up.",
+      "A resume analyzer and builder that scores across impact, skills, structure, ATS readiness, and writing — every check visible, matched against any job description, with a step-by-step builder and live PDF export. The deterministic scoring engine works without an AI key; optional Claude features propose rewrites that the same rules verify.",
     categories: ["AI", "Full Stack"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "pdf.js", "Firebase"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "unpdf", "Firebase", "Claude API", "Vitest"],
     features: [
       "Transparent scoring across 5 weighted categories with a letter grade (A+ to D)",
       "Job-description keyword matching and ATS-readiness analysis",
       "Step-by-step resume builder with templates and client-side PDF export",
+      "Optional Claude bullet rewrites rechecked by deterministic rules, plus recruiter first impressions",
+      "Vitest coverage of validation, scoring, keyword boundaries, and AI rewrite verification; CI gates tests, type checks, and production builds",
     ],
     image: "/projects/resume/poster.jpg",
     video: "/projects/resume/demo.mp4",
@@ -184,8 +349,9 @@ export const projects: Project[] = [
     featured: true,
     architecture: [
       { component: "Next.js app", detail: "Builder and analyzer UI" },
-      { component: "pdf.js", detail: "Client-side PDF text extraction" },
-      { component: "Scoring engine", detail: "5-category weighted scoring, in-browser" },
+      { component: "unpdf", detail: "Serverless-safe PDF text extraction through Next.js route handlers" },
+      { component: "Scoring engine", detail: "Pure, deterministic scoring across 5 weighted categories" },
+      { component: "Claude API", detail: "Optional rewrites verified by the scoring engine" },
       { component: "Firebase", detail: "Optional auth and saved resumes" },
     ],
   },
@@ -257,6 +423,7 @@ export const projects: Project[] = [
     ],
     image: "/projects/formula1one/7.gif",
     github: "https://github.com/shreyas463/Formula1Won",
+    demo: "https://formula1won.netlify.app/",
     featured: true,
   },
   {
@@ -371,6 +538,7 @@ export const projects: Project[] = [
     features: ["Fast search across all generations", "Rich stat and evolution views"],
     image: "/projects/Pokemon/1.gif",
     github: "https://github.com/shreyas463/PokeInfo-Hub",
+    demo: "https://pokeinfohub.netlify.app/",
   },
   {
     id: "virtual-art",

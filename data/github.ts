@@ -8,9 +8,16 @@ export interface Repo {
 
 /**
  * Static fallback shown when the GitHub API is unavailable or rate-limited.
- * Mirrors the featured repositories as of August 2026.
+ * Mirrors the featured repositories as of October 2026.
  */
 export const fallbackRepos: Repo[] = [
+{
+  "name": "EvalForge",
+  "description": "Continuous evaluation and regression gates for AI applications.",
+  "url": "https://github.com/shreyas463/EvalForge",
+  "language": "Python",
+  "stars": 0
+},
   {
     name: "WalletLens",
     description: "Free, open-source Rocket Money — Plaid sync and subscription detection.",
