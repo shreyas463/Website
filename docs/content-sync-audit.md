@@ -5,7 +5,7 @@ Compared the supplied resume with site data, all 102 repositories returned by th
 ## Updated
 
 - Replaced `public/resume.pdf` byte-for-byte with the supplied PDF; existing download URLs remain valid.
-- Matched GlobalLogic to the resume's single SDET role, August 2025–present, and its four bullets, including Python synthetic-data tooling and Azure Service Bus.
+- Matched GlobalLogic to the resume's single SDET role, August 2025–present, while preserving the seven previous GlobalLogic bullets at the user's request. Removed the role summary.
 - Updated profile current role and timeline, testing chatbot answers, and skills missing from the resume.
 - Added [EvalForge](https://github.com/shreyas463/EvalForge), [jobscout](https://github.com/shreyas463/jobscout), [OpsPulse](https://github.com/shreyas463/OpsPulse-Monitoring-Dashboard-with-Discord-Gmail-Alerts), [PageLens](https://github.com/shreyas463/PageLens), [Sticky Notepad](https://github.com/shreyas463/sticky-notepad), [Pokémon TCG Battle Agent](https://github.com/shreyas463/pokemon-tcg-ai-agent), and [Student Health Risk](https://github.com/shreyas463/kaggle-playground-s6e7). New images are labeled project overviews, not screenshots.
 - Corrected [Resume Analyzer](https://github.com/shreyas463/AI-Powered-Resume-Analyzer)'s stale client-only/pdf.js description: unpdf extraction, optional Claude rewrites with deterministic verification, Vitest, and CI.

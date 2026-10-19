@@ -67,7 +67,7 @@ const INTENTS: Intent[] = [
     answer: () => ({
       paragraphs: [
         `Right now he's a ${current.role} at ${current.company}${current.client ? ` (${current.client})` : ""}, ${current.start}–${current.end}.`,
-        current.summary,
+        ...(current.summary ? [current.summary] : []),
       ],
       links: [{ label: "See experience", href: "#experience" }],
     }),
@@ -122,7 +122,7 @@ const INTENTS: Intent[] = [
     keywords: ["testing", "test", "tests", "qa", "sdet", "automation", "selenium", "cucumber", "playwright", "quality", "bdd", "rest assured", "jenkins", "pipeline", "validation"],
     answer: () => ({
       paragraphs: [
-        current.summary,
+        ...(current.summary ? [current.summary] : []),
         ...current.bullets,
       ],
     }),

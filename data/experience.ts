@@ -23,12 +23,15 @@ export const experience: Experience[] = [
   "end": "Present",
   "location": "Chicago, IL · Hybrid",
   "current": true,
-  "summary": "Test automation, inventory reconciliation, and repeatable performance testing for Walgreens RxI.",
+  "summary": "",
   "bullets": [
-    "Automated 300+ pharmacy workflows with Java, Selenium, and Cucumber, integrating regression execution into Jenkins and Azure DevOps and isolating a batch-processing race condition.",
-    "Built a reconciliation service to detect missing, delayed, and mismatched inventory records across REST APIs, Cosmos DB, and Databricks, replacing nearly 6 weeks of manual verification per release.",
-    "Created Python tools for synthetic test data and ingestion through REST APIs and Azure Service Bus; used JMeter to measure p90, p95, and p99 latency, throughput, and errors in repeatable performance tests.",
-    "Added AI-assisted mismatch classification and investigation recommendations, reaching approximately 90% category accuracy on 100+ resolved cases and reducing engineer triage time by roughly 30%."
+      "Built a Java reconciliation service for pharmacy-inventory data, detecting missing, delayed, and mismatched records across REST APIs, Cosmos DB, Azure Storage, and Databricks; eliminated nearly 6 weeks of manual validation per release.",
+      "Added AI-assisted mismatch classification and investigation recommendations, reducing engineer triage time roughly 30%; evaluated against 100+ resolved mismatches with about 90% accuracy in identifying issue categories.",
+      "Own the build and deploy path end to end, authoring Jenkins and Azure DevOps pipelines (Docker, Maven) that gate every release on DSCSA compliance, audit, returns, and stock-management checks, shipping 14+ releases.",
+      "Debugged production failures across application, API, and data layers, isolating a race condition between batch jobs that produced inconsistent downstream records.",
+      "Built Java/Selenium/Cucumber automation for 300+ pharmacy workflows across web, mobile, APIs, and backend systems, bringing targeted regression coverage to approximately 65%.",
+      "Built performance-analysis tooling around JMeter, converting raw load-test output into p90/p95/p99 latency, throughput, and failure-rate reports to catch regressions before release.",
+      "Built REST API and database validation with Rest Assured, Postman, and SQL, verifying payloads, authentication, and business logic against Swagger/OpenAPI contracts and cross-checking record integrity across 3 distributed data stores."
   ],
   "technologies": [
     "Java",
