@@ -123,7 +123,6 @@ export function Experience() {
         <SectionHeading
           index="02"
           title="Experience"
-          subtitle="Engineering impact across enterprise systems, startups-inside-consultancies, and research labs."
         />
 
         <div className="relative space-y-6 before:absolute before:bottom-4 before:left-[5px] before:top-4 before:w-px before:bg-line sm:before:left-[5px]">

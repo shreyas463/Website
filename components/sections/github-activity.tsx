@@ -1,7 +1,7 @@
 import { Star, ExternalLink } from "lucide-react";
 import { GithubIcon } from "@/components/ui/brand-icons";
 import { profile } from "@/data/profile";
-import { fallbackRepos, type Repo } from "@/data/github";
+import { excludedGithubRepos, fallbackRepos, type Repo } from "@/data/github";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 
@@ -24,7 +24,7 @@ async function getRepos(): Promise<{ repos: Repo[]; live: boolean }> {
     if (!res.ok) throw new Error(`GitHub API ${res.status}`);
     const data = (await res.json()) as GitHubRepoResponse[];
     const repos = data
-      .filter((r) => !r.fork && r.description)
+      .filter((r) => !r.fork && r.description && !excludedGithubRepos.has(r.name.toLowerCase()))
       .slice(0, 6)
       .map((r) => ({
         name: r.name,
