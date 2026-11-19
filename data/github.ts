@@ -8,9 +8,30 @@ export interface Repo {
 
 /**
  * Static fallback shown when the GitHub API is unavailable or rate-limited.
- * Mirrors the featured repositories as of October 2026.
+ * Mirrors the featured repositories as of November 2026.
  */
 export const fallbackRepos: Repo[] = [
+{
+  "name": "tiny-llm",
+  "description": "Understanding language models means building and measuring the training loop yourself.",
+  "url": "https://github.com/shreyas463/tiny-llm",
+  "language": "Python",
+  "stars": 0
+},
+{
+  "name": "Medu",
+  "description": "Learning hieroglyphs is easier when you can explore and arrange the signs.",
+  "url": "https://github.com/shreyas463/medu",
+  "language": "TypeScript",
+  "stars": 0
+},
+{
+  "name": "Festivs",
+  "description": "A holiday greeting should feel personal and be easy to share.",
+  "url": "https://github.com/shreyas463/festivs",
+  "language": "TypeScript",
+  "stars": 0
+},
 {
   "name": "EvalForge",
   "description": "Continuous evaluation and regression gates for AI applications.",

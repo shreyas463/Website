@@ -1,5 +1,6 @@
 export type ProjectCategory =
   | "Full Stack"
+  | "Frontend"
   | "Backend"
   | "AI"
   | "Cloud"
@@ -23,6 +24,75 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+{
+  "id": "tiny-llm",
+  "title": "tiny-llm",
+  "problem": "Understanding language models means building and measuring the training loop yourself.",
+  "solution": "A GPT trained from scratch on TinyStories, including a byte-level BPE tokenizer, causal Transformer, training pipeline, evaluation, and text generation. The documented 13.8M-parameter CPU run reached about 6.93 held-out perplexity.",
+  "categories": [
+    "AI",
+    "Research"
+  ],
+  "stack": [
+    "Python",
+    "Transformer",
+    "Byte-level BPE"
+  ],
+  "features": [
+    "Custom tokenizer and causal Transformer with tied embeddings",
+    "Reproducible configs, checkpoint resume, and held-out evaluation",
+    "Compared training schedules and a larger model; documented the larger model failing to beat the baseline"
+  ],
+  "image": "/projects/tiny-llm/overview.svg",
+  "github": "https://github.com/shreyas463/tiny-llm",
+  "featured": true
+},
+{
+  "id": "medu",
+  "title": "Medu",
+  "problem": "Learning hieroglyphs is easier when you can explore and arrange the signs.",
+  "solution": "An interactive, sign-by-sign Egyptian hieroglyph reader. Explore a 24-sign alphabet and the Unicode catalog, search meanings and sounds, then carve signs into a shareable line. It explains individual signs rather than translating sentences.",
+  "categories": [
+    "Frontend"
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Unicode Unikemet"
+  ],
+  "features": [
+    "Searchable sign catalog with drag-and-drop and Carve controls",
+    "Shareable Gardiner-code URL fragments and image export",
+    "Static app with no account or database"
+  ],
+  "image": "/projects/medu/overview.svg",
+  "github": "https://github.com/shreyas463/medu",
+  "featured": true
+},
+{
+  "id": "festivs",
+  "title": "Festivs",
+  "problem": "A holiday greeting should feel personal and be easy to share.",
+  "solution": "An interactive holiday-card maker. Choose a festival, add a note and effects, and share a link that opens into an animated card. The card lives in the URL fragment, with no account or database.",
+  "categories": [
+    "Frontend"
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Vite"
+  ],
+  "features": [
+    "Festival selection, personal notes, and visual effects",
+    "Tap-to-open card animation and image download",
+    "Shareable cards encoded in the URL fragment"
+  ],
+  "image": "/projects/festivs/overview.svg",
+  "github": "https://github.com/shreyas463/festivs",
+  "demo": "https://shreyas463.github.io/festivs/",
+  "featured": true
+},
 {
   "id": "evalforge",
   "title": "EvalForge",
