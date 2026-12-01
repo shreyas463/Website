@@ -12,6 +12,7 @@ import {
 } from "@/lib/chatbot";
 import { profile } from "@/data/profile";
 import { cn } from "@/lib/utils";
+import { useResumeDialog } from "./resume-dialog";
 
 interface Message {
   id: number;
@@ -21,6 +22,7 @@ interface Message {
 }
 
 function AnswerBody({ answer, onNavigate }: { answer: ChatAnswer; onNavigate: () => void }) {
+  const { openResume } = useResumeDialog();
   return (
     <div className="space-y-2">
       {answer.paragraphs.map((p, i) => (
@@ -43,9 +45,24 @@ function AnswerBody({ answer, onNavigate }: { answer: ChatAnswer; onNavigate: ()
       {answer.links ? (
         <div className="flex flex-wrap gap-1.5 pt-1">
           {answer.links.map((l) => {
-            const internal = l.href.startsWith("#");
             const common =
               "inline-flex items-center rounded-md border border-line-bright px-2.5 py-1 text-xs font-medium text-accent transition-colors hover:bg-accent hover:text-background";
+            if (l.href === "#request-resume") {
+              return (
+                <button
+                  key={l.href}
+                  type="button"
+                  className={common}
+                  onClick={() => {
+                    openResume();
+                    onNavigate();
+                  }}
+                >
+                  {l.label}
+                </button>
+              );
+            }
+            const internal = l.href.startsWith("#");
             return internal ? (
               <button
                 key={l.href}
@@ -65,7 +82,6 @@ function AnswerBody({ answer, onNavigate }: { answer: ChatAnswer; onNavigate: ()
                 target={l.href.startsWith("mailto:") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 className={common}
-                download={l.href === profile.resumeUrl ? true : undefined}
               >
                 {l.label}
               </a>

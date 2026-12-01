@@ -1,13 +1,15 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowDownRight, ArrowUpRight, FileDown, Mail } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/brand-icons";
 import { profile } from "@/data/profile";
 import { useToast } from "@/components/ui/toast";
+import { useResumeDialog } from "@/components/ui/resume-dialog";
 
 export function Hero() {
   const toast = useToast();
+  const { openResume } = useResumeDialog();
   function copyEmail() {
     navigator.clipboard.writeText(profile.email)
       .then(() => toast("Email copied to clipboard", "success"))
@@ -35,7 +37,7 @@ export function Hero() {
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href="#projects" className="ink-button group">Explore selected work <ArrowDownRight size={17} className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" /></a>
-              <a href={profile.resumeUrl} download className="paper-button"><FileDown size={16} /> Resume</a>
+              <button type="button" onClick={openResume} className="paper-button">Resume</button>
               <button type="button" onClick={copyEmail} className="paper-button"><Mail size={16} /> Copy email</button>
             </div>
           </div>

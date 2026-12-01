@@ -16,7 +16,6 @@ export const profile = {
   schoolEmail: "shreyasc@cpp.edu",
   availability: "Open to software engineering opportunities",
   currentRole: "Software Development Engineer in Test @ GlobalLogic (Walgreens Boots Alliance)",
-  resumeUrl: "/resume.pdf",
   social: {
     github: "https://github.com/shreyas463",
     linkedin: "https://www.linkedin.com/in/shreyaschaudharysc/",
