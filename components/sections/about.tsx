@@ -26,7 +26,6 @@ const building = [
 
 export function About() {
   const { about, testimonial } = profile;
-  const firstName = profile.name.split(" ")[0];
 
   return (
     <section id="about" className="scroll-mt-20 pb-24 pt-16">
@@ -35,44 +34,7 @@ export function About() {
           01 <span className="mx-2 text-muted">✦</span> About
         </p>
 
-        <div className="mt-8 grid items-center gap-12 lg:grid-cols-[1.15fr_.85fr]">
-          <div>
-            <h2 className="display-type text-5xl leading-[.95] tracking-[-.04em] sm:text-7xl">
-              Hey, I&apos;m <span className="italic text-accent-2">{firstName}.</span>
-            </h2>
-            <div className="mt-6 max-w-xl space-y-4 text-base leading-relaxed text-muted sm:text-lg">
-              <p>{about.intro}</p>
-              <p>
-                That work has run through WebPT, Walgreens, and Method — full-stack products,
-                pharmacy-scale systems, and research on autonomous vehicles and deep learning.
-              </p>
-            </div>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-[320px] lg:mx-0 lg:justify-self-end">
-            <p
-              className={`${hand.className} absolute -top-8 right-2 z-10 rotate-6 text-3xl text-accent sm:text-4xl`}
-            >
-              that&apos;s me!
-            </p>
-            <div className="rotate-2 border border-[#e7dcc4] bg-[#f6f1e4] p-3 pb-12 shadow-[10px_14px_0_rgba(0,0,0,.28)]">
-              <div className="relative aspect-[4/5] overflow-hidden bg-[#ddd4c2]">
-                <Image
-                  src={profile.photo}
-                  alt={`Portrait of ${profile.name}`}
-                  fill
-                  sizes="320px"
-                  className="object-cover"
-                />
-              </div>
-              <p className={`${hand.className} absolute inset-x-0 bottom-2 text-center text-2xl text-[#3d3428]`}>
-                San Mateo, CA
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-16 grid items-start gap-10 lg:grid-cols-[.85fr_1.15fr]">
+        <div className="mt-8 grid items-start gap-10 lg:grid-cols-[.85fr_1.15fr]">
           <div className="relative -rotate-1 border border-[#e4d3ae] bg-[#f4ead6] px-6 py-6 text-[#2c2820] shadow-[7px_9px_0_rgba(0,0,0,.2)]">
             <p className={`${hand.className} text-4xl text-accent-2`}>Currently</p>
             <ul className="mt-4 space-y-3">
