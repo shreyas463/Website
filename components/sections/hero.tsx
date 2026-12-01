@@ -32,8 +32,12 @@ export function Hero() {
               Software<br /><span className="relative ml-[.1em] italic text-accent-2">engineer.</span>
             </h1>
             <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-              {profile.tagline} Currently shipping pharmacy-scale systems at
-              <span className="font-medium text-foreground"> GlobalLogic × Walgreens</span>.
+              Software Engineer building{" "}
+              <span className="font-medium text-foreground">
+                AI-powered products, agentic workflows, and scalable software systems.
+              </span>{" "}
+              Engineering experience across{" "}
+              <span className="font-medium text-foreground">WebPT, Walgreens, and Method.</span>
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href="#projects" className="ink-button group">Explore selected work <ArrowDownRight size={17} className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" /></a>

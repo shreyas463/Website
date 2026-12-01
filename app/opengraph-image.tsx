@@ -67,7 +67,7 @@ export default function OpengraphImage() {
             {profile.name}
           </div>
           <div style={{ display: "flex", fontSize: 34, color: "#94a3b8", maxWidth: 980 }}>
-            Software Engineer — full-stack systems, intelligent products, reliable automation
+            Software Engineer — AI-powered products, agentic workflows, scalable systems
           </div>
         </div>
 
@@ -82,7 +82,7 @@ export default function OpengraphImage() {
         >
           <div style={{ display: "flex" }}>shreyaschaudhary.netlify.app</div>
           <div style={{ display: "flex", color: "#22d3ee" }}>
-            GlobalLogic × Walgreens · Cal Poly Pomona
+            WebPT · Walgreens · Method
           </div>
         </div>
       </div>
