@@ -18,6 +18,7 @@ import {
   FolderGit2,
   Cpu,
   BookOpen,
+  Award,
   Mail,
   Moon,
   TerminalSquare,
@@ -77,6 +78,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
       { id: "projects", label: "Go to Projects", icon: FolderGit2, run: goTo("projects") },
       { id: "skills", label: "Go to Skills", icon: Cpu, run: goTo("skills") },
       { id: "publications", label: "Go to Research", icon: BookOpen, run: goTo("publications") },
+      { id: "certifications", label: "Go to Certifications", icon: Award, run: goTo("certifications") },
       { id: "contact", label: "Go to Contact", icon: Mail, run: goTo("contact") },
       {
         id: "resume",

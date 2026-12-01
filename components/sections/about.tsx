@@ -8,7 +8,7 @@ export function About() {
   const { about, testimonial } = profile;
 
   return (
-    <section id="about" className="scroll-mt-20 py-24">
+    <section id="about" className="scroll-mt-20 pb-24 pt-10">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading index="01" title="About" subtitle={about.intro} />
 
@@ -80,7 +80,7 @@ export function About() {
                   </h3>
                   <ol className="relative space-y-4 border-l border-line pl-5">
                     {about.timeline.map((t) => (
-                      <li key={t.year} className="relative">
+                        <li key={`${t.year}-${t.event}`} className="relative">
                         <span
                           className="absolute -left-[23px] top-1.5 h-1.5 w-1.5 rounded-full bg-accent"
                           aria-hidden

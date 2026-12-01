@@ -10,6 +10,7 @@ export const sectionIds = [
   "skills",
   "architecture",
   "publications",
+  "certifications",
   "github",
   "contact",
 ] as const;
@@ -22,5 +23,6 @@ export const navLinks: { id: SectionId; label: string }[] = [
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
   { id: "publications", label: "Research" },
+  { id: "certifications", label: "Certifications" },
   { id: "contact", label: "Contact" },
 ];
