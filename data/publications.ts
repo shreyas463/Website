@@ -68,6 +68,13 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    id: "claude-certified-associate",
+    title: "Claude Certified Associate — Foundations",
+    issuer: "Anthropic",
+    issued: "Nov 2026",
+    link: "https://www.credly.com/badges/fbf99552-ea0d-4795-9d32-e8a2dd6a09fb",
+  },
+  {
     id: "gl-agentic-ai",
     title: "AI 203b: GL Certified AI Professional — Agentic AI (Langflow)",
     issuer: "GlobalLogic",
