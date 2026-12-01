@@ -15,7 +15,7 @@ export const profile = {
   email: "shreyaschaudhary3@gmail.com",
   schoolEmail: "shreyasc@cpp.edu",
   availability: "Open to software engineering opportunities",
-  currentRole: "Software Development Engineer in Test @ GlobalLogic (Walgreens Boots Alliance)",
+  currentRole: "Software Development Engineer in Test @ WebPT",
   social: {
     github: "https://github.com/shreyas463",
     linkedin: "https://www.linkedin.com/in/shreyaschaudharysc/",
@@ -53,8 +53,11 @@ export const profile = {
     focus:
       "Currently focused on backend, full-stack, and forward-deployed engineering roles where I can own technically complex systems in production.",
     timeline: [
-      { year: "2026", event: "Shipping DSCSA-compliant releases of Walgreens RxI — 8,000 stores, 9M+ daily patients" },
-      { year: "2025", event: "M.S. Computer Science, Cal Poly Pomona (4.0 GPA) · Full-stack intern at Method · Joined GlobalLogic as SDET" },
+      { year: "2026", event: "Sep — Joined WebPT as a Software Development Engineer in Test" },
+      { year: "2026", event: "Mar — Full-time Software Engineer at Walgreens" },
+      { year: "2025", event: "Aug — Joined Walgreens as a Software Development Engineer in Test Intern" },
+      { year: "2025", event: "Jun — Full-Stack Engineering Intern at Method" },
+      { year: "2025", event: "May — Graduated, M.S. Computer Science, Cal Poly Pomona (4.0 GPA)" },
       { year: "2024", event: "SWE intern at Method" },
       { year: "2024", event: "Autonomous vehicle research at Cal Poly" },
       { year: "2023", event: "B.E. Computer Science · Started M.S. in California" },
