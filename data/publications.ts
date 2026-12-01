@@ -68,6 +68,41 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    id: "gl-agentic-ai",
+    title: "AI 203b: GL Certified AI Professional — Agentic AI (Langflow)",
+    issuer: "GlobalLogic",
+    issued: "Oct 2026",
+    link: "https://glx.globallogic.com/certify/2046d7a9-a969-4eae-82ae-babf14522b35",
+  },
+  {
+    id: "gl-claude-code",
+    title: "AI 204b: GL Certified AI Professional — Claude Code",
+    issuer: "GlobalLogic",
+    issued: "Oct 2026",
+    link: "https://glx.globallogic.com/certify/686a84b4-cd72-4cff-88bb-3438f73cae3b",
+  },
+  {
+    id: "claude-code-101",
+    title: "Claude Code 101",
+    issuer: "Anthropic Education",
+    issued: "Apr 2026",
+    link: "https://verify.skilljar.com/c/osx4sxbdso9y",
+  },
+  {
+    id: "claude-101",
+    title: "Claude 101",
+    issuer: "Anthropic Education",
+    issued: "Apr 2026",
+    link: "https://verify.skilljar.com/c/2xrsfhngw452",
+  },
+  {
+    id: "workato-3",
+    title: "Automation Pro III",
+    issuer: "Workato",
+    issued: "May 2025",
+    link: "https://verify.skilljar.com/c/pgzf4vp5g67n",
+  },
+  {
     id: "ai-hackathon",
     title: "AI Hackathon 2025",
     issuer: "Cal Poly Pomona",
@@ -79,21 +114,14 @@ export const certifications: Certification[] = [
     title: "Automation Pro I",
     issuer: "Workato",
     issued: "Apr 2025",
-    link: "https://www.linkedin.com/in/shreyaschaudharysc/details/certifications/",
+    link: "https://verify.skilljar.com/c/szyktcq3wn3q",
   },
   {
     id: "workato-2",
     title: "Automation Pro II",
     issuer: "Workato",
     issued: "Apr 2025",
-    link: "https://credentials.workato.com/b311b5e9-0c3d-4e2c-a9dc-91a6026a4a24#acc.QJTP1Xmx",
-  },
-  {
-    id: "workato-3",
-    title: "Automation Pro III",
-    issuer: "Workato",
-    issued: "May 2025",
-    link: "https://www.linkedin.com/in/shreyaschaudharysc/details/certifications/",
+    link: "https://credentials.workato.com/b311b5e9-0c3d-4e2c-a9dc-91a6026a4a24",
   },
   {
     id: "databricks-genai",
