@@ -68,6 +68,7 @@ export const projects: Project[] = [
   ],
   "image": "/projects/medu/overview.svg",
   "github": "https://github.com/shreyas463/medu",
+  "demo": "https://shreyas463.github.io/medu/",
   "featured": true
 },
 {
