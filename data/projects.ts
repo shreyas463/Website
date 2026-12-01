@@ -66,7 +66,7 @@ export const projects: Project[] = [
     "Shareable Gardiner-code URL fragments and image export",
     "Static app with no account or database"
   ],
-  "image": "/projects/medu/overview.svg",
+  "image": "/projects/medu/demo.gif",
   "github": "https://github.com/shreyas463/medu",
   "demo": "https://shreyas463.github.io/medu/",
   "featured": true
@@ -89,7 +89,7 @@ export const projects: Project[] = [
     "Tap-to-open card animation and image download",
     "Shareable cards encoded in the URL fragment"
   ],
-  "image": "/projects/festivs/overview.svg",
+  "image": "/projects/festivs/demo.gif",
   "github": "https://github.com/shreyas463/festivs",
   "demo": "https://shreyas463.github.io/festivs/",
   "featured": true
