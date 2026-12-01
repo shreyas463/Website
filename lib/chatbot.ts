@@ -66,7 +66,7 @@ const INTENTS: Intent[] = [
     keywords: ["now", "currently", "current", "these days", "at the moment", "present", "today", "working on"],
     answer: () => ({
       paragraphs: [
-        `Right now he's a ${current.role} at ${current.company}${current.client ? ` (${current.client})` : ""}, ${current.start}–${current.end}.`,
+        `Right now he's a ${current.role} at ${current.client ? `${current.client}, ${current.company}` : current.company}, ${current.start}–${current.end}.`,
         ...(current.summary ? [current.summary] : []),
       ],
       links: [{ label: "See experience", href: "#experience" }],
