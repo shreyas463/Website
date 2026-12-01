@@ -187,10 +187,11 @@ const INTENTS: Intent[] = [
   },
   {
     id: "certifications",
-    keywords: ["certification", "certifications", "certificate", "certificates", "certified", "workato", "databricks", "coursera", "credential"],
+    keywords: ["certification", "certifications", "certificate", "certificates", "certified", "workato", "databricks", "coursera", "credential", "claude"],
     answer: () => ({
       paragraphs: ["Certifications:"],
       bullets: certifications.map((c) => `${c.title} — ${c.issuer} (${c.issued})`),
+      links: [{ label: "See certifications", href: "#certifications" }],
     }),
   },
   {

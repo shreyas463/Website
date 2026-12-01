@@ -6,7 +6,7 @@ import { Experience } from "@/components/sections/experience";
 import { Projects } from "@/components/sections/projects";
 import { Skills } from "@/components/sections/skills";
 import { Architecture } from "@/components/sections/architecture";
-import { Publications } from "@/components/sections/publications";
+import { Certifications, Publications } from "@/components/sections/publications";
 import { GitHubActivity } from "@/components/sections/github-activity";
 import { Contact } from "@/components/sections/contact";
 import { Chatbot } from "@/components/ui/chatbot";
@@ -23,6 +23,7 @@ export default function Home() {
         <Skills />
         <Architecture />
         <Publications />
+        <Certifications />
         <GitHubActivity />
         <Contact />
       </main>

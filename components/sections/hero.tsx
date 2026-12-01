@@ -17,7 +17,7 @@ export function Hero() {
   }
 
   return (
-    <section className="hero-paper relative min-h-svh overflow-hidden border-b border-line px-5 pb-14 pt-28 sm:px-8 lg:px-12">
+    <section className="hero-paper relative overflow-hidden border-b border-line px-5 pb-8 pt-28 sm:px-8 lg:px-12">
       <div className="mx-auto max-w-[1440px]">
         <div className="mb-8 flex items-center justify-between border-b border-line pb-3 font-mono text-[10px] uppercase tracking-[0.24em] text-muted sm:text-xs">
           <span>Portfolio / 2026</span>
@@ -35,9 +35,13 @@ export function Hero() {
               Software Engineer building{" "}
               <span className="font-medium text-foreground">
                 AI-powered products, agentic workflows, and scalable software systems.
-              </span>{" "}
-              Engineering experience across{" "}
-              <span className="font-medium text-foreground">WebPT, Walgreens, and Method.</span>
+              </span>
+            </p>
+            <p className="mt-5 max-w-2xl text-2xl font-medium leading-snug tracking-tight text-foreground sm:text-3xl">
+              <span className="mb-2 block font-mono text-[11px] font-normal uppercase tracking-[0.22em] text-accent">
+                Engineering experience across
+              </span>
+              WebPT <span className="text-accent">·</span> Walgreens <span className="text-accent">·</span> Method
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href="#projects" className="ink-button group">Explore selected work <ArrowDownRight size={17} className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" /></a>
@@ -57,7 +61,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-24 grid gap-4 border-t border-line pt-5 text-sm sm:grid-cols-[1fr_auto] sm:items-center">
+        <div className="mt-12 grid gap-4 border-t border-line pt-5 text-sm sm:grid-cols-[1fr_auto] sm:items-center">
           <p className="max-w-3xl font-mono text-xs uppercase tracking-[.17em] text-muted">Full-stack engineering · backend systems · AI products · cloud applications · test automation</p>
           <div className="flex items-center gap-5 text-muted">
             <a href={profile.social.github} target="_blank" rel="noreferrer" className="hover:text-accent" aria-label="GitHub"><GithubIcon size={18} /></a>

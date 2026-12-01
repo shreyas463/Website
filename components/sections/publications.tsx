@@ -53,36 +53,44 @@ export function Publications() {
             </Reveal>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
 
-        <Reveal>
-          <h3 className="mb-5 mt-14 text-sm font-semibold uppercase tracking-widest text-muted">
-            Certifications
-          </h3>
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {certifications.map((cert) => (
-              <li key={cert.id}>
-                <a
-                  href={cert.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex h-full items-start gap-3 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-line-bright"
-                >
-                  <span className="mt-0.5 text-accent">
-                    <Award size={16} aria-hidden />
+export function Certifications() {
+  return (
+    <section id="certifications" className="scroll-mt-20 py-24">
+      <div className="mx-auto max-w-6xl px-5">
+        <SectionHeading
+          index="07"
+          title="Certifications"
+          subtitle="Credentials across agentic AI, Claude, and automation."
+        />
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {certifications.map((cert) => (
+            <li key={cert.id}>
+              <a
+                href={cert.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex h-full items-start gap-3 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-line-bright"
+              >
+                <span className="mt-0.5 text-accent">
+                  <Award size={16} aria-hidden />
+                </span>
+                <span>
+                  <span className="block text-sm font-medium leading-snug group-hover:text-accent">
+                    {cert.title}
                   </span>
-                  <span>
-                    <span className="block text-sm font-medium leading-snug group-hover:text-accent">
-                      {cert.title}
-                    </span>
-                    <span className="mt-0.5 block text-xs text-muted">
-                      {cert.issuer} · {cert.issued}
-                    </span>
+                  <span className="mt-0.5 block text-xs text-muted">
+                    {cert.issuer} · {cert.issued}
                   </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
