@@ -3,7 +3,7 @@ export const profile = {
   monogram: "SC",
   headline: "Software Engineer",
   tagline:
-    "Software Engineer building scalable full-stack systems, intelligent products, and reliable automation.",
+    "Software Engineer building AI-powered products, agentic workflows, and scalable software systems. Engineering experience across WebPT, Walgreens, and Method.",
   roles: [
     "Full-Stack Engineering",
     "Backend Systems",
