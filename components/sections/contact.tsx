@@ -1,12 +1,13 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Mail, FileDown, Copy, Loader2, Send } from "lucide-react";
+import { Mail, Copy, Loader2, Send } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/brand-icons";
 import { profile } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { useToast } from "@/components/ui/toast";
+import { useResumeDialog } from "@/components/ui/resume-dialog";
 
 const FORM_ENDPOINT = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT;
 
@@ -14,6 +15,7 @@ type FormStatus = "idle" | "sending" | "sent";
 
 export function Contact() {
   const toast = useToast();
+  const { openResume } = useResumeDialog();
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
 
@@ -125,14 +127,14 @@ export function Contact() {
                   </a>
                 </li>
                 <li>
-                  <a
-                    href={profile.resumeUrl}
-                    download
-                    className="flex items-center gap-3 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-line-bright"
+                  <button
+                    type="button"
+                    onClick={openResume}
+                    className="flex w-full items-center gap-3 rounded-xl border border-line bg-surface p-4 text-left transition-colors hover:border-line-bright"
                   >
-                    <FileDown size={17} className="text-accent" aria-hidden />
-                    <span className="text-sm">Download resume (PDF)</span>
-                  </a>
+                    <Mail size={17} className="text-accent" aria-hidden />
+                    <span className="text-sm">Resume</span>
+                  </button>
                 </li>
               </ul>
             </div>

@@ -2,18 +2,20 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Menu, X, FileDown, Command } from "lucide-react";
+import { Menu, X, Command } from "lucide-react";
 import { navLinks } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 import { profile } from "@/data/profile";
 import { ThemeToggle } from "./theme-toggle";
 import { useCommandPalette } from "./command-palette";
+import { useResumeDialog } from "./resume-dialog";
 
 export function Navbar() {
   const [active, setActive] = useState<string>("");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { setOpen: openPalette } = useCommandPalette();
+  const { openResume } = useResumeDialog();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -93,14 +95,13 @@ export function Navbar() {
             <span>K</span>
           </button>
           <ThemeToggle />
-          <a
-            href={profile.resumeUrl}
-            download
+          <button
+            type="button"
+            onClick={openResume}
             className="hidden h-9 items-center gap-2 rounded-md bg-accent px-3.5 text-sm font-medium text-background transition-opacity hover:opacity-90 sm:flex"
           >
-            <FileDown size={15} aria-hidden />
             Resume
-          </a>
+          </button>
           <button
             type="button"
             className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-muted lg:hidden"
@@ -131,14 +132,16 @@ export function Navbar() {
               </li>
             ))}
             <li className="mt-2">
-              <a
-                href={profile.resumeUrl}
-                download
+              <button
+                type="button"
+                onClick={() => {
+                  setOpen(false);
+                  openResume();
+                }}
                 className="flex h-10 w-full items-center justify-center gap-2 rounded-md bg-accent text-sm font-medium text-background"
               >
-                <FileDown size={15} aria-hidden />
-                Download Resume
-              </a>
+                Resume
+              </button>
             </li>
           </ul>
         </div>

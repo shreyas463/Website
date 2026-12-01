@@ -14,6 +14,7 @@ import { profile } from "@/data/profile";
 import { experience } from "@/data/experience";
 import { projects } from "@/data/projects";
 import { skillCategories } from "@/data/skills";
+import { useResumeDialog } from "./resume-dialog";
 
 interface TerminalContextValue {
   open: boolean;
@@ -38,7 +39,7 @@ const HELP = `available commands:
   projects      what I've built
   skills        what I work with
   contact       how to reach me
-  resume        download my resume
+  resume        request my resume
   sudo hire-me  ???
   clear         clear the terminal`;
 
@@ -77,7 +78,10 @@ function runCommand(raw: string): { output: string; action?: "resume" | "contact
         action: "contact",
       };
     case "resume":
-      return { output: "downloading resume.pdf…", action: "resume" };
+      return {
+        output: `Please email ${profile.name} at ${profile.email}.`,
+        action: "resume",
+      };
     case "clear":
       return { output: "", action: "clear" };
     case "sudo hire-me":
@@ -109,6 +113,7 @@ export function TerminalProvider({ children }: { children: ReactNode }) {
   const [historyIndex, setHistoryIndex] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const { openResume } = useResumeDialog();
 
   useEffect(() => {
     if (open) inputRef.current?.focus();
@@ -142,7 +147,10 @@ export function TerminalProvider({ children }: { children: ReactNode }) {
       { kind: "input", text: raw },
       ...(output ? [{ kind: "output" as const, text: output }] : []),
     ]);
-    if (action === "resume") window.location.href = profile.resumeUrl;
+    if (action === "resume") {
+      setOpen(false);
+      openResume();
+    }
     if (action === "contact") {
       setOpen(false);
       document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });

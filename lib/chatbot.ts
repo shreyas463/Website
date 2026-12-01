@@ -201,7 +201,7 @@ const INTENTS: Intent[] = [
       paragraphs: [`${profile.availability}. ${profile.about.focus}`],
       links: [
         { label: "Get in touch", href: "#contact" },
-        { label: "Download resume", href: profile.resumeUrl },
+        { label: "Request resume", href: "#request-resume" },
       ],
     }),
   },
@@ -227,8 +227,8 @@ const INTENTS: Intent[] = [
     id: "resume",
     keywords: ["resume", "cv", "download", "pdf"],
     answer: () => ({
-      paragraphs: ["You can grab his resume here:"],
-      links: [{ label: "Download resume (PDF)", href: profile.resumeUrl }],
+      paragraphs: [`Please email ${profile.name} at ${profile.email}.`],
+      links: [{ label: "Request resume", href: "#request-resume" }],
     }),
   },
   {

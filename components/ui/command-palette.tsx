@@ -19,7 +19,6 @@ import {
   Cpu,
   BookOpen,
   Mail,
-  FileDown,
   Moon,
   TerminalSquare,
 } from "lucide-react";
@@ -28,6 +27,7 @@ import { profile } from "@/data/profile";
 import { projects } from "@/data/projects";
 import { cn } from "@/lib/utils";
 import { useTerminal } from "./terminal";
+import { useResumeDialog } from "./resume-dialog";
 
 interface PaletteContextValue {
   open: boolean;
@@ -54,6 +54,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   const [selected, setSelected] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const { setOpen: setTerminalOpen } = useTerminal();
+  const { openResume } = useResumeDialog();
 
   const close = useCallback(() => {
     setOpen(false);
@@ -79,12 +80,12 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
       { id: "contact", label: "Go to Contact", icon: Mail, run: goTo("contact") },
       {
         id: "resume",
-        label: "Download Resume",
-        hint: "PDF",
-        icon: FileDown,
+        label: "Request Resume",
+        hint: "email",
+        icon: Mail,
         run: () => {
           close();
-          window.location.href = profile.resumeUrl;
+          openResume();
         },
       },
       {
@@ -119,7 +120,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
         run: openUrl(p.github),
       })),
     ];
-  }, [close, setTerminalOpen]);
+  }, [close, openResume, setTerminalOpen]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
