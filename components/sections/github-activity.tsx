@@ -55,7 +55,7 @@ export async function GitHubActivity() {
     <section id="github" className="scroll-mt-20 bg-surface/40 py-24">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading
-          index="08"
+          index="07"
           title="Open Source & Activity"
           subtitle={
             live

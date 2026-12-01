@@ -8,7 +8,7 @@ export function Publications() {
     <section id="publications" className="scroll-mt-20 py-24">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading
-          index="06"
+          index="05"
           title="Publications & Research"
           subtitle="Peer-reviewed work across autonomous vehicles, deep learning, and computer vision."
         />
@@ -63,7 +63,7 @@ export function Certifications() {
     <section id="certifications" className="scroll-mt-20 py-24">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading
-          index="07"
+          index="06"
           title="Certifications"
           subtitle="Credentials across agentic AI, Claude, and automation."
         />

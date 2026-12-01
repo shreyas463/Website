@@ -75,7 +75,7 @@ export function Contact() {
     <section id="contact" className="scroll-mt-20 py-24">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading
-          index="09"
+          index="08"
           title="Get In Touch"
           subtitle="I'm open to software engineering roles — backend, full-stack, or forward-deployed. If you're building something interesting, let's talk."
         />
