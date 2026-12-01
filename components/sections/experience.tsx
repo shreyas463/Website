@@ -35,11 +35,19 @@ function ExperienceCard({
           <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <h3 className="text-lg font-semibold">
               {item.role}
-              <span className="text-muted"> · </span>
-              <span className="text-accent">{item.company}</span>
               {item.client ? (
-                <span className="text-sm font-normal text-muted"> ({item.client})</span>
-              ) : null}
+                <>
+                  <span className="text-muted"> · </span>
+                  <span className="text-accent">{item.client}</span>
+                  <span className="text-muted"> · </span>
+                  <span>{item.company}</span>
+                </>
+              ) : (
+                <>
+                  <span className="text-muted"> · </span>
+                  <span className="text-accent">{item.company}</span>
+                </>
+              )}
             </h3>
             <p className="font-mono text-xs text-muted">
               {item.start} — {item.end}
